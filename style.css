@@ -12,7 +12,6 @@ body{
     align-items: center;
     background:url('length.jpg');
     background-size: cover;
-    object-fit: cover;
     background-position:center;
 }
 .box{
